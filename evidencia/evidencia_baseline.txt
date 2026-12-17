@@ -1,0 +1,9 @@
+Dec 17 14:58:44 lab-victim sshd-session[1441]: Failed password for soclab from 192.168.170.129 port 38784 ssh2
+Dec 17 14:58:44 lab-victim sshd-session[1444]: Failed password for soclab from 192.168.170.129 port 38808 ssh2
+Dec 17 14:58:44 lab-victim sshd-session[1442]: Failed password for soclab from 192.168.170.129 port 38782 ssh2
+Dec 17 14:58:44 lab-victim sshd-session[1440]: Failed password for soclab from 192.168.170.129 port 38786 ssh2
+Dec 17 14:58:46 lab-victim sshd-session[1440]: Failed password for soclab from 192.168.170.129 port 38786 ssh2
+Dec 17 14:58:47 lab-victim sshd-session[1444]: Failed password for soclab from 192.168.170.129 port 38808 ssh2
+Dec 17 14:58:47 lab-victim sshd-session[1441]: Failed password for soclab from 192.168.170.129 port 38784 ssh2
+Dec 17 14:58:47 lab-victim sshd-session[1442]: Failed password for soclab from 192.168.170.129 port 38782 ssh2
+Dec 17 14:58:47 lab-victim sshd-session[1440]: Accepted password for soclab from 192.168.170.129 port 38786 ssh2
